@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electricity Bill Calculator</title>
+    <link type="text/css" rel="stylesheet" href="../Tariffcalculator/tc.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Electricity Bill Calculator</h2>
+    <h2>Santhosh-2500080189</h2>
+
+    <label>Enter Units Used:</label>
+    <input type="number" id="units" placeholder="Enter total units">
+
+    <button onclick="calculateBill()">Calculate Bill</button>
+
+    <div id="result" class="result" style="display:none;"></div>
+
+    <div class="slabs">
+        <h3>Consumption Slab And Rates</h3>
+        <ul>
+            <li> Between 0 – 100 units →> ₹5 per unit</li>
+            <li> Between 101 – 200 units →> ₹7 per unit</li>
+            <li>Above 200 units →> ₹10 per unit</li>
+        </ul>
+    </div>
+</div>
+
+<script src="../Tariffcalculator/tc.js"></script>
+
+</body>
+</html>
